@@ -1,0 +1,64 @@
+/* =====================================================
+   Ace Magbanua Portfolio (Sidebar version, light + dark) - css/style.css
+   Dark palette:  #0B1B28 Deep Blue | #3B82F6 Electric Blue | #FFFFFF text
+                  #94A3B8 Slate Gray | #1E293B Dark Blue cards
+   Light palette: see [data-theme="light"] below
+   Layout: Flexbox + CSS Grid + media/container queries (360px to 1920px)
+   ===================================================== */
+
+/* ---------- 1. Design tokens (colors live here ONLY) ---------- */
+:root {
+  color-scheme: dark;
+
+  --bg: #0B1B28;
+  --primary: #3B82F6;
+  --primary-btn: #2563EB;      /* deeper blue so white button text passes 4.5:1 contrast */
+  --text: #FFFFFF;
+  --muted: #94A3B8;
+  --card: #1E293B;
+
+  --card-glass: rgba(30, 41, 59, 0.65);
+  --line: rgba(59, 130, 246, 0.28);
+  --glow: 0 0 28px rgba(59, 130, 246, 0.35);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+
+  --header-bg: rgba(11, 27, 40, 0.97);
+  --inset: rgba(11, 27, 40, 0.6);          /* skill boxes, inputs, tech tags */
+  --section-alt: rgba(30, 41, 59, 0.28);   /* Projects section background */
+  --accent-text: #93c5fd;                  /* light-blue text: dates, links, tags */
+  --error: #fca5a5;
+  --tag-text: #e2e8f0;
+  --placeholder: #7f92a8;
+  --nav-hover: rgba(59, 130, 246, 0.16);
+
+  --font-heading: "JetBrains Mono", Consolas, "Courier New", monospace;
+  --font-body: "JetBrains Mono", Consolas, "Courier New", monospace;
+
+  --radius: 14px;
+  --sidebar-w: 270px;
+  --topbar-h: 64px;            /* height of the top bar on phones; 0 when the sidebar is shown */
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg: #F8FAFC;
+  --text: #0B1B28;
+  --muted: #475569;
+  --card: #FFFFFF;
+
+  --card-glass: rgba(255, 255, 255, 0.92);
+  --primary: #2563EB;
+  --line: rgba(37, 99, 235, 0.25);
+  --glow: 0 0 22px rgba(37, 99, 235, 0.25);
+  --shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+
+  --header-bg: rgba(255, 255, 255, 0.97);
+  --inset: rgba(37, 99, 235, 0.06);
+  --section-alt: rgba(37, 99, 235, 0.05);
+  --accent-text: #1d4ed8;
+  --error: #b91c1c;
+  --tag-text: #334155;
+  --placeholder: #64748b;
+  --nav-hover: rgba(37, 99, 235, 0.1);
+}

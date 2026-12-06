@@ -1,0 +1,36 @@
+/* Reset and base element styles */
+/* ---------- 2. Reset and base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--topbar-h) + 0.5rem); }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--bg);
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+h1, h2, h3, h4 { font-family: var(--font-heading); line-height: 1.2; margin: 0 0 0.6rem; }
+p { margin: 0 0 1rem; color: var(--muted); }
+
+:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+
+/* .container also acts as a "container query" box, so grids adapt to the
+   space that is really available (the page is narrower when the sidebar is shown) */
+.container { width: min(1180px, 100% - 2rem); margin-inline: auto; container-type: inline-size; }
+
+.skip-link {
+  position: absolute; left: -999px; top: 0;
+  background: var(--primary-btn); color: #fff;
+  padding: 0.6rem 1rem; z-index: 400; font-weight: 600;
+}
+.skip-link:focus { left: 0; }
+
+.icon { width: 22px; height: 22px; }

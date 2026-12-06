@@ -1,0 +1,64 @@
+/* Sidebar / top bar, hamburger, slide-in menu, nav links */
+/* ---------- 4. Sidebar / top bar ----------
+   Phones and tablets (default): a slim top bar with a hamburger; the menu slides in from the left.
+   Desktop (1100px and up): the same <header> becomes a fixed sidebar. */
+.site-header {
+  position: sticky; top: 0; z-index: 100;
+  height: var(--topbar-h);
+  display: flex; align-items: center; justify-content: space-between;
+  padding-inline: 1rem;
+  background: var(--header-bg);
+  border-bottom: 1px solid var(--line);
+}
+
+.brand { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; }
+.brand-mark {
+  font-family: var(--font-heading); font-weight: 800; font-size: 1.5rem;
+  letter-spacing: -0.04em; color: var(--primary);
+  text-shadow: 0 0 14px rgba(59, 130, 246, 0.45);
+}
+.brand-name { font-family: var(--font-heading); font-weight: 600; font-size: 1.05rem; }
+
+/* Hamburger button */
+.nav-toggle {
+  display: flex; flex-direction: column; justify-content: center; gap: 5px;
+  width: 44px; height: 44px; padding: 10px;
+  background: transparent; border: 2px solid var(--line); border-radius: 10px; cursor: pointer;
+}
+.nav-toggle span { display: block; height: 3px; width: 100%; background: var(--text); border-radius: 2px; transition: transform 0.25s ease, opacity 0.25s ease; }
+.nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+.nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+/* The slide-in menu panel (phones) */
+.site-nav {
+  position: fixed; top: var(--topbar-h); left: 0; bottom: 0;
+  width: min(290px, 86vw);
+  display: flex; flex-direction: column; gap: 1.5rem;
+  padding: 1.2rem;
+  background: var(--bg);
+  border-right: 1px solid var(--line);
+  overflow-y: auto;
+  transform: translateX(-100%);
+  visibility: hidden;                       /* hidden links cannot be tabbed to while closed */
+  transition: transform 0.3s ease, visibility 0.3s;
+}
+.site-nav.is-open { transform: none; visibility: visible; }
+
+.nav-overlay {
+  position: fixed; inset: var(--topbar-h) 0 0 0; z-index: 90;
+  background: rgba(0, 0, 0, 0.55);
+  opacity: 0; visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s;
+}
+.nav-overlay.is-visible { opacity: 1; visibility: visible; }
+
+.nav-links { display: flex; flex-direction: column; gap: 0.25rem; }
+.nav-link {
+  display: block; padding: 0.75rem 1rem;
+  border-left: 3px solid transparent; border-radius: 10px;
+  text-decoration: none; font-weight: 500; font-size: 0.95rem;
+  transition: background 0.2s, color 0.2s;
+}
+.nav-link:hover { background: var(--nav-hover); }
+.nav-link.is-active { color: var(--primary); background: var(--nav-hover); border-left-color: var(--primary); font-weight: 600; }

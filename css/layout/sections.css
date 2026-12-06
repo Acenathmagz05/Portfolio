@@ -1,0 +1,9 @@
+/* General section wrappers and headings */
+/* ---------- 6. General sections ---------- */
+.section { padding: 4rem 0; }
+.section-dark { background: var(--section-alt); border-block: 1px solid var(--line); }
+.section-blue { background: transparent; }
+
+.section-head { margin-bottom: 2.2rem; }
+.section-head h2 { font-size: clamp(1.6rem, 5vw, 2.2rem); font-weight: 700; }
+.section-sub { max-width: 58ch; }
