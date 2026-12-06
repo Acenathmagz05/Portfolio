@@ -1,0 +1,11 @@
+/* Services section */
+/* ---------- 9. Services ---------- */
+.services-grid { display: grid; gap: 1.4rem; grid-template-columns: 1fr; }
+.service-card { transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s; }
+.service-card:hover { transform: translateY(-5px); border-color: var(--primary); box-shadow: var(--glow); }
+.service-card h3 { margin-bottom: 0.5rem; }
+.service-icon {
+  width: 56px; height: 56px; margin-bottom: 1rem;
+  display: grid; place-items: center; font-size: 1.6rem;
+  background: rgba(59,130,246,0.15); border: 1px solid var(--line); border-radius: 14px;
+}

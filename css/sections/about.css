@@ -1,0 +1,8 @@
+/* About section */
+/* ---------- 7. About ---------- */
+.about-grid { display: grid; gap: 1.5rem; }
+.about-card strong { color: var(--text); }
+.card .card-subtitle { margin-top: 1.6rem; margin-bottom: 0.8rem; }
+.aim-list { list-style: disc; padding-left: 1.2rem; display: grid; gap: 0.7rem; }
+.aim-list li { color: var(--muted); }
+.aim-list li::marker { color: var(--primary); }
