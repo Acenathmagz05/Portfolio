@@ -1,0 +1,28 @@
+/* Responsive rules A: container queries */
+/* =====================================================
+   RESPONSIVE RULES
+   A) Container queries: grids react to the space they really have,
+      so they stay correct with or without the sidebar.
+   B) Media queries: only used for the sidebar switch (1100px) and big screens.
+   ===================================================== */
+
+/* A) Container queries ---------------------------------------------------- */
+@container (min-width: 560px) {
+  .cert-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@container (min-width: 600px) {
+  .project-grid { grid-template-columns: repeat(2, 1fr); }
+  .contact-form { padding: 2rem; }
+}
+@container (min-width: 720px) {
+  .hero-inner { grid-template-columns: 1.1fr 0.9fr; }
+  .hero-photo { order: 0; }
+  .photo-frame { width: min(400px, 100%); }
+  .about-grid { grid-template-columns: repeat(2, 1fr); }
+  .services-grid { grid-template-columns: repeat(3, 1fr); }
+  .contact-grid { grid-template-columns: 0.9fr 1.1fr; align-items: start; }
+}
+@container (min-width: 960px) {
+  .project-grid { grid-template-columns: repeat(3, 1fr); }
+  .cert-grid { grid-template-columns: repeat(4, 1fr); }
+}

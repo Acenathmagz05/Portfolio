@@ -1,0 +1,30 @@
+/* =====================================================
+   Ace Magbanua Portfolio - css/style.css
+   This file only lists the other stylesheets, in the same order
+   as the original single file (the ORDER matters in CSS).
+   Edit the real styles inside the folders:
+     base/  layout/  components/  sections/  effects/  responsive/
+   ===================================================== */
+
+@import url("base/variables.css");
+@import url("base/reset.css");
+@import url("components/buttons.css");
+@import url("layout/sidebar.css");
+@import url("components/theme-toggle.css");
+@import url("sections/hero.css");
+@import url("layout/sections.css");
+@import url("components/cards.css");
+@import url("sections/about.css");
+@import url("components/skills.css");
+@import url("components/timeline.css");
+@import url("sections/projects.css");
+@import url("components/lightbox.css");
+@import url("sections/services.css");
+@import url("sections/certificates.css");
+@import url("sections/contacts.css");
+@import url("sections/cta-banner.css");
+@import url("layout/footer.css");
+@import url("effects/aurora-background.css");
+@import url("responsive/container-queries.css");
+@import url("responsive/media-queries.css");
+@import url("responsive/reduced-motion.css");

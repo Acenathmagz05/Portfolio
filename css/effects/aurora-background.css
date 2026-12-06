@@ -1,0 +1,22 @@
+/* Animated aurora background */
+/* ---------- Animated aurora background ---------- */
+body::before, body::after {
+  content: ""; position: fixed; z-index: -1; pointer-events: none;
+  width: 65vmax; height: 65vmax; border-radius: 50%;
+  filter: blur(80px); opacity: 0.5;
+  will-change: transform;
+}
+body::before {
+  top: -25vmax; left: -15vmax;
+  background: radial-gradient(circle, #3B82F6 0%, rgba(59,130,246,0) 65%);
+  animation: aurora-a 10s ease-in-out infinite alternate;
+}
+body::after {
+  bottom: -30vmax; right: -20vmax;
+  background: radial-gradient(circle, #2563EB 0%, rgba(30,41,59,0.6) 45%, rgba(30,41,59,0) 70%);
+  animation: aurora-b 14s ease-in-out infinite alternate;
+}
+[data-theme="light"] body::before, [data-theme="light"] body::after { opacity: 0.22; }
+
+@keyframes aurora-a { from { transform: translate(0, 0) scale(1); }   to { transform: translate(45vw, 30vh) scale(1.25); } }
+@keyframes aurora-b { from { transform: translate(0, 0) scale(1.1); } to { transform: translate(-45vw, -30vh) scale(0.9); } }
