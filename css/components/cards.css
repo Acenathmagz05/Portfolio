@@ -1,0 +1,9 @@
+/* Generic card */
+.card {
+  background: var(--card-glass);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+}
+.card h3 { color: var(--text); font-size: 1.2rem; margin-bottom: 1.1rem; }

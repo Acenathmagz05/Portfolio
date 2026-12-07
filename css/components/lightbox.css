@@ -1,0 +1,72 @@
+/* Lightbox / image modal */
+/* Lightbox / modal (always dark, in both themes) */
+.lightbox { position: fixed; inset: 0; z-index: 300; background: rgba(5, 12, 20, 0.94); display: grid; place-items: center; padding: 1rem; }
+.lightbox[hidden] { display: none; }
+.lightbox figure { margin: 0; max-width: 95vw; max-height: 90vh; text-align: center; }
+.lightbox img { max-height: 78vh; width: auto; margin-inline: auto; border-radius: 12px; border: 2px solid var(--primary); box-shadow: var(--glow); }
+.lightbox figcaption { color: #fff; margin-top: 0.8rem; font-weight: 600; }
+.lightbox-close {
+  position: absolute; top: 1rem; right: 1rem; width: 46px; height: 46px; border-radius: 50%;
+  border: 0; background: var(--primary-btn); color: #fff; font-size: 2rem; line-height: 1; cursor: pointer;
+}
+
+/* Hidden state must win over display:flex */
+.lightbox[hidden] { display: none; }
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(1rem, 4vw, 2.5rem);
+  background: rgba(4, 12, 20, 0.88);
+  backdrop-filter: blur(6px);
+  animation: lb-fade 0.18s ease-out;
+}
+
+/* "Whole image" = contain, never crop */
+.lightbox-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: min(1100px, 100%);
+  max-height: 100%;
+}
+
+.lightbox-figure img {
+  display: block;
+  max-width: 100%;
+  max-height: 80vh;        /* image always fully visible */
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+
+#lightboxCaption {
+  color: #e2e8f0;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: clamp(0.5rem, 2vw, 1.25rem);
+  right: clamp(0.5rem, 2vw, 1.25rem);
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  font-size: 1.75rem;
+  line-height: 1;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.12);
+  cursor: pointer;
+}
+.lightbox-close:hover { background: rgba(255, 255, 255, 0.25); }
+
+@keyframes lb-fade { from { opacity: 0; } to { opacity: 1; } }

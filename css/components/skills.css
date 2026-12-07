@@ -1,0 +1,26 @@
+/* Skills (icons and progress bars) */
+.skill-group { font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--primary); margin: 0.5rem 0 0.8rem; }
+.skill-list { display: grid; gap: 0.8rem; margin-bottom: 1.2rem; grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr)); }
+.skill {
+  background: var(--inset);
+  border: 1px solid var(--line); border-radius: 12px;
+  padding: 0.8rem 1rem;
+}
+.skill-top { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; font-weight: 600; font-size: 0.9rem; margin-bottom: 0.5rem; }
+.skill-name { display: inline-flex; align-items: center; gap: 0.6rem; }
+.skill-ico {
+  flex: none;
+  display: inline-grid; place-items: center;
+  width: 30px; height: 30px; border-radius: 8px;
+  background: rgba(59, 130, 246, 0.18); border: 1px solid var(--line);
+  color: var(--primary); font-family: var(--font-heading); font-size: 0.72rem; font-weight: 800;
+}
+.bar { height: 8px; background: rgba(148, 163, 184, 0.25); border-radius: 999px; overflow: hidden; }
+.bar-fill {
+  display: block; height: 100%; width: 0;
+  background: linear-gradient(90deg, #2563EB, #60a5fa);
+  border-radius: 999px;
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.7);
+  transition: width 1.2s ease;
+}
+.bar-fill.animate { width: var(--level); }

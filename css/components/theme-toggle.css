@@ -1,0 +1,15 @@
+/* Hire Me + light/dark theme toggle button */
+/* Hire Me + theme toggle: two separate buttons, stacked with a gap */
+.sidebar-actions { margin-top: auto; display: grid; gap: 0.8rem; }
+
+.theme-toggle {
+  display: flex; align-items: center; justify-content: center; gap: 0.6rem;
+  width: 100%; padding: 0.7rem 1rem;
+  border: 2px solid var(--line); border-radius: 10px;
+  background: transparent; color: var(--text);
+  font-family: var(--font-heading); font-weight: 600; font-size: 0.9rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+.theme-toggle:hover { transform: translateY(-2px); background: var(--nav-hover); border-color: var(--primary); }
+.theme-ico { font-size: 1.1rem; line-height: 1; }
