@@ -3,8 +3,8 @@
 Personal portfolio website of **Ace Nathaniel Y. Magbanua** (BS Information Technology, 3rd Year, Caraga State University - Main Campus, CCIS).
 Built for **IT 110 - Web Systems and Technologies**.
 
-**Live site:** https://YOUR-NAME.vercel.app  <!-- EDIT HERE -->
-**Repository:** https://github.com/YOUR-USERNAME/portfolio  <!-- EDIT HERE -->
+**Live site:** https://ace-magbanua.vercel.app/  <!-- EDIT HERE -->
+**Repository:** https://github.com/Acenathmagz05/Portfolio.git  <!-- EDIT HERE -->
 
 ## Sections
 Home, About (About Me, Skills, Experience, Education), Projects (Graphic Design and Front-End and Systems), Services, Certificates, Contacts.
